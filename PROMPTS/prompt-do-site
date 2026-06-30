@@ -1,0 +1,55 @@
+Você é um especialista em design cinematográfico para web. Quero criar um site premium e cinemático para vender quadros e tapetes artesanais feitos com técnica de tufting (feitos à mão).
+Vou te enviar fotos dos meus produtos. Use essas fotos como imagens reais do site.
+---
+🎬 1. PLANEJAMENTO DE CENAS
+- Crie uma estrutura de seções com narrativa visual como um filme
+- Cada seção deve transmitir artesanato, exclusividade e luxo acessível
+- Composição com primeiro plano (produto), fundo desfocado ou texturizado e movimento sutil
+- Seções sugeridas: Hero (impacto), Sobre a técnica Tufting, Galeria de produtos, Formulário de orçamento, Rodapé
+🌀 2. PROFUNDIDADE VISUAL (PARALLAX)
+- Use as fotos enviadas em camadas: produto no foreground, fundo separado
+- Efeito parallax ao rolar a página
+- As fotos dos produtos devem flutuar levemente na tela
+🎥 3. ANIMAÇÕES CINEMATOGRÁFICAS
+- Hero: zoom lento (efeito Ken Burns) na foto principal
+- Galeria: pan suave ao passar o mouse
+- Seções: fade-in com tilt ao entrar na viewport
+- Cada seção com movimento diferente, como câmeras de cinema
+✨ 4. TRANSIÇÕES E MÁSCARAS
+- Fades suaves entre seções com gradiente escuro nas bordas
+- Máscaras com clip-path para revelar imagens ao rolar
+- Transições de entrada cinematográficas (opacity + transform + blur)
+⏱ 5. CSS COM TIMING REALISTA
+- Use cubic-bezier personalizados: cubic-bezier(0.25, 0.46, 0.45, 0.94)
+- Scroll-driven animations com animation-timeline: scroll()
+- Movimento que desacelera suavemente como câmera parando
+📋 6. FORMULÁRIO DE ORÇAMENTO (obrigatório)
+O formulário deve conter os seguintes campos:
+- Nome do cliente
+- Telefone
+- Tipo de produto: [ ] Quadro  [ ] Tapete
+- Tamanho desejado (campo de texto livre, ex: 50x70cm)
+- Upload de foto de referência (o cliente envia o modelo que quer)
+- Observações adicionais
+- Botão: "Solicitar Orçamento pelo WhatsApp"
+Ao clicar no botão, o site deve abrir o WhatsApp com a seguinte mensagem pré-preenchida enviada para o número 5511959175925:
+---
+Olá! Gostaria de solicitar um orçamento:
+👤 Nome: [nome preenchido]
+📞 Telefone: [telefone preenchido]
+🛋 Produto: [Quadro ou Tapete]
+📐 Tamanho: [tamanho preenchido]
+📝 Observações: [observações preenchidas]
+📎 Foto de referência: [nome do arquivo enviado]
+---
+A foto de referência deve ser exibida na própria página como preview antes de enviar.
+🎨 7. IDENTIDADE VISUAL
+- Paleta: tons terrosos, bege, off-white, detalhes em dourado
+- Fontes: título em serif elegante (ex: Playfair Display), corpo em sans-serif (ex: Inter)
+- Espaço em branco generoso, layout premium
+- Frase de impacto no hero: "Arte feita à mão. Para durar para sempre."
+📸 8. FOTOS
+- Use as fotos que vou enviar junto com este prompt como imagens reais do site
+- Coloque-as na galeria, no hero e nas seções de destaque
+- Trate-as com filtros sutis (leve contraste e saturação) para parecerem editoriais
+Entregue o código completo em um único arquivo HTML com CSS e JS embutidos, pronto para abrir no navegador ou publicar online.
